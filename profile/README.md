@@ -15,7 +15,7 @@
 | 价值观 | 信｜言出必行，值得托付 · 朴｜回归本质，删繁就简 · 循｜闭环沉淀，持续打磨 · 拓｜向下扎根，向外拓界 · 路｜尊重脉络，自成路径 |
 | 行为准则 | 工程优先，理性用智 · 开放协作，长期迭代 · 审慎落地，风险可控 |
 
-![信朴 Xomaps 企业文化墙](assets/xinpu-culture-wall.svg)
+![信朴 Xomaps 企业文化墙](assets/xomaps-culture-wall.svg)
 
 信朴科技（Xomaps）是一家以自研底座为支撑的企业 AI 落地服务商——AI 落地的亲历者：先在自己身上完成 AI Native 转型，自研业务系统与 Agent 在真实业务中每天生产运行，用自己跑通的系统为客户交付确定性。围绕企业 AI 落地提供场景诊断、Agent 定制、AI 原生研发与培训、云与托管 IT 服务。多年企业内部信息化建设经验、自研 AI 中台（AgentScope 运行时 + 企业知识库 + MCP 开放网关）与渐进式升级路径设计，是我们区别于纯咨询培训机构的根本。中英双语服务全球客户，官网 [www.xomaps.com](https://www.xomaps.com)。
 
@@ -77,7 +77,7 @@
 | Values | Integrity（信）: do what we say, be worth entrusting · Simplicity（朴）: back to essentials, cut complexity · Momentum（循）: close loops, keep polishing · Expansion（拓）: root downward, reach outward · Path（路）: respect context, no one-size-fits-all |
 | Principles | Engineering first, reason with restraint · Open collaboration, long-term iteration · Prudent delivery, controlled risk |
 
-![Xomaps Culture Wall](assets/xinpu-culture-wall-en.svg)
+![Xomaps Culture Wall](assets/xomaps-culture-wall-en.svg)
 
 Xomaps Technology is an enterprise AI landing service provider built on self-developed foundations — we are hands-on AI adopters: we completed our own AI-native transformation first, with self-developed business systems and agents running in production on our real business every day, delivering to clients the certainty of systems we run ourselves. We provide enterprise AI landing services: scenario diagnosis, Agent customization, AI-native engineering enablement, and cloud & managed IT. Years of in-house enterprise IT experience, a self-built AI middle platform (AgentScope runtime + enterprise knowledge base + MCP open gateway) and incremental upgrade-path design set us apart from pure consultancies and training vendors. Serving clients worldwide in English and Chinese via [www.xomaps.com](https://www.xomaps.com).
 
