@@ -32,6 +32,12 @@
 
 工程实践、架构与治理文档发在 [blog.xomaps.com](https://blog.xomaps.com)：
 
+- [小成本官网的五步路径：自建服务器、Hugo、GitHub Pages、Cloudflare Pages 与百度收录](https://blog.xomaps.com/post/low-cost-static-site-five-steps/)（2026-11-29）
+- [取证照片水印的元数据保全管线：预提取、方向感知、回写与三级降级](https://blog.xomaps.com/post/exif-watermark-pipeline/)（2026-11-28）
+- [户外广告空位选点的完整方法链：档期反存在谓词、分组限额与两阶段贪心](https://blog.xomaps.com/post/grouped-spot-selection/)（2026-11-28）
+- [企业开放接口的大模型元工具收敛与串联调用防护链](https://blog.xomaps.com/post/meta-tool-gateway/)（2026-11-28）
+- [派单任务的差分同步与状态收敛：集合求差、数据事实准绳与三向兜底](https://blog.xomaps.com/post/task-diff-sync/)（2026-11-28）
+- [多租户数据隔离的读闸：持久化生命周期回调与切面时序](https://blog.xomaps.com/post/tenant-isolation-read-gate/)（2026-11-28）
 - [MCP 工具总线：协议机制、与 REST 的分工和落地边界](https://blog.xomaps.com/post/mcp-tool-bus/)（2026-11-21）
 - [数字员工生产落地案例：节点、账号与退回机制](https://blog.xomaps.com/post/digital-worker-as-process-node/)（2026-11-20）
 - [从文字到语音：办公信息的载体升级与 AI 的全景理解](https://blog.xomaps.com/post/voice-office-carrier-upgrade/)（2026-11-20）
@@ -88,6 +94,12 @@ Xomaps Technology is an enterprise AI landing service provider built on self-dev
 
 Engineering practice, architecture and governance notes live at [blog.xomaps.com](https://blog.xomaps.com):
 
+- [A Five-Step Path to a Low-Cost Website: Self-Hosted Server, Hugo, GitHub Pages, Cloudflare Pages, and Baidu Indexing](https://blog.xomaps.com/en/post/low-cost-static-site-five-steps/) (2026-11-29)
+- [A Metadata-Preserving Watermark Pipeline for Evidence Photos: Pre-Extraction, Orientation Awareness, Rewrite-Back, and Three-Level Fallback](https://blog.xomaps.com/en/post/exif-watermark-pipeline/) (2026-11-28)
+- [A Complete Method Chain for Outdoor-Ad Spot Selection: Anti-Existence Scheduling Predicates, Grouped Quotas, and Two-Phase Greedy Selection](https://blog.xomaps.com/en/post/grouped-spot-selection/) (2026-11-28)
+- [Meta-Tool Convergence for Enterprise APIs and a Chained LLM Call Defense Line](https://blog.xomaps.com/en/post/meta-tool-gateway/) (2026-11-28)
+- [Differential Sync and State Convergence for Fieldwork Tasks: Set Difference, Data-Fact Ground Truth, and Three-Way Fallbacks](https://blog.xomaps.com/en/post/task-diff-sync/) (2026-11-28)
+- [The Read Gate of Multi-Tenant Isolation: Persistence Lifecycle Callbacks and Aspect Ordering](https://blog.xomaps.com/en/post/tenant-isolation-read-gate/) (2026-11-28)
 - [The MCP Tool Bus: My Questions, Trade-offs, and Boundaries](https://blog.xomaps.com/en/post/mcp-tool-bus/) (2026-11-21)
 - [A Digital Worker in Production: Nodes, Accounts, and Rollback Mechanisms](https://blog.xomaps.com/en/post/digital-worker-as-process-node/) (2026-11-20)
 - [From Text to Voice: The Carrier Upgrade of Office Information and AI's Full-Picture Understanding](https://blog.xomaps.com/en/post/voice-office-carrier-upgrade/) (2026-11-20)
