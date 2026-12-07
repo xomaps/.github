@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/xomaps-logo-dark.svg">
+    <img src="assets/xomaps-logo.svg" alt="信朴科技 Xomaps" width="320">
+  </picture>
+</p>
+
 # 信朴科技（Xomaps）
 
 [中文](#信朴科技omaps) · [English](#english) · [官网](https://www.xomaps.com) · [技术博客](https://blog.xomaps.com)
