@@ -32,6 +32,7 @@
 
 工程实践、架构与治理文档发在 [blog.xomaps.com](https://blog.xomaps.com)：
 
+- [多租户 SaaS 的访问控制架构：主体能力码、数据范围与目录驱动](https://blog.xomaps.com/post/multi-tenant-access-architecture/)（2026-12-27）
 - [内部文档外泄治理：设备准入与行为留痕](https://blog.xomaps.com/post/internal-document-leakage-governance/)（2026-12-16）
 - [小成本官网的五步路径：自建服务器、Hugo、GitHub Pages、Cloudflare Pages 与百度收录](https://blog.xomaps.com/post/low-cost-static-site-five-steps/)（2026-11-29）
 - [取证照片水印的元数据保全管线：预提取、方向感知、回写与三级降级](https://blog.xomaps.com/post/exif-watermark-pipeline/)（2026-11-28）
@@ -95,6 +96,7 @@ Xomaps Technology is an enterprise AI landing service provider built on self-dev
 
 Engineering practice, architecture and governance notes live at [blog.xomaps.com](https://blog.xomaps.com):
 
+- [Access Control Architecture for Multi-Tenant SaaS: Subject Capability Codes, Data Scopes, and Catalog-Driven Configuration](https://blog.xomaps.com/en/post/multi-tenant-access-architecture/) (2026-12-27)
 - [Internal Document Leakage Governance: Device Admission and Behavior Tracing](https://blog.xomaps.com/en/post/internal-document-leakage-governance/) (2026-12-16)
 - [A Five-Step Path to a Low-Cost Website: Self-Hosted Server, Hugo, GitHub Pages, Cloudflare Pages, and Baidu Indexing](https://blog.xomaps.com/en/post/low-cost-static-site-five-steps/) (2026-11-29)
 - [A Metadata-Preserving Watermark Pipeline for Evidence Photos: Pre-Extraction, Orientation Awareness, Rewrite-Back, and Three-Level Fallback](https://blog.xomaps.com/en/post/exif-watermark-pipeline/) (2026-11-28)
